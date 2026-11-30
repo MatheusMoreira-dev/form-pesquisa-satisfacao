@@ -29,8 +29,11 @@ export const QuestionnaireData = {
         "Fonoaudiologia",
         "Terapia Ocupacional",
         "Fisioterapia",
-        "Outra",
       ],
+      input: {
+        label: "Outra",
+        placeholder: "Digite qual terapia...",
+      },
     },
 
     {

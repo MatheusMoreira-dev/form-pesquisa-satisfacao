@@ -50,6 +50,7 @@ export function Questionario({ cliente }) {
 
     const payload = {
       numeroCarteirinha: cliente?.numeroCarteirinha,
+      nomeCompleto: cliente?.nomeCompleto,
       respostas: {
         ...response,
         elogio,
@@ -61,6 +62,7 @@ export function Questionario({ cliente }) {
       await enviarRespostas(payload);
       await enviarParaPlanilha([
         payload.numeroCarteirinha,
+        payload.nomeCompleto,
         ...Object.values(payload.respostas),
       ]);
 
@@ -141,6 +143,13 @@ export function Questionario({ cliente }) {
                   {option}
                 </QuestionnaireChoice>
               ))}
+
+              {question.input && (
+                <QuestionnaireInput
+                  aria-label={question.input.label}
+                  placeholder={question.input.placeholder}
+                />
+              )}
             </QuestionnaireChoices>
           ) : (
             <QuestionnaireInput
