@@ -109,7 +109,7 @@ function FormCarteirinha() {
               <Field>
                 <FieldLabel>N° da Carteirinha</FieldLabel>
                 <FieldDescription>
-                  Os 17 números da sua carteirinha Unimed Cariri
+                  Os 17 números da sua carteirinha Unimed
                 </FieldDescription>
 
                 <Input
