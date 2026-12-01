@@ -1,7 +1,7 @@
 import PesquisaSatisfacao from "./pages/PesquisaSatisfacao";
 import ValidacaoUsuario from "./pages/ValidacaoUsuario";
 import PesquisaRespondida from "./pages/PesquisaRespondida";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import MainLayout from "./layouts/MainLayout";
 
 function App() {
@@ -16,6 +16,7 @@ function App() {
               path="/pesquisa-respondida"
               element={<PesquisaRespondida />}
             />
+            <Route path="*" element={<Navigate to="/" replace />} />
           </Route>
         </Routes>
       </BrowserRouter>
