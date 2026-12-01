@@ -32,7 +32,7 @@ export const QuestionnaireData = {
       ],
       input: {
         label: "Outra",
-        placeholder: "Digite qual terapia...",
+        placeholder: "Outras: Digite sua resposta aqui...",
       },
     },
 
@@ -43,11 +43,11 @@ export const QuestionnaireData = {
       type: "single",
       required: true,
       options: [
-        "Muito insatisfeito",
-        "Insatisfeito",
-        "Regular",
-        "Satisfeito",
         "Muito satisfeito",
+        "Satisfeito",
+        "Regular",
+        "Insatisfeito",
+        "Muito insatisfeito",
       ],
     },
 
@@ -58,11 +58,11 @@ export const QuestionnaireData = {
       type: "single",
       required: true,
       options: [
-        "Muito insatisfeito",
-        "Insatisfeito",
-        "Regular",
-        "Satisfeito",
         "Muito satisfeito",
+        "Satisfeito",
+        "Regular",
+        "Insatisfeito",
+        "Muito insatisfeito",
       ],
     },
 
@@ -74,11 +74,11 @@ export const QuestionnaireData = {
       type: "single",
       required: true,
       options: [
-        "Muito insatisfeito",
-        "Insatisfeito",
-        "Regular",
-        "Satisfeito",
         "Muito satisfeito",
+        "Satisfeito",
+        "Regular",
+        "Insatisfeito",
+        "Muito insatisfeito",
       ],
     },
 
@@ -89,11 +89,11 @@ export const QuestionnaireData = {
       type: "single",
       required: true,
       options: [
-        "Muito insatisfeito",
-        "Insatisfeito",
-        "Regular",
-        "Satisfeito",
         "Muito satisfeito",
+        "Satisfeito",
+        "Regular",
+        "Insatisfeito",
+        "Muito insatisfeito",
       ],
     },
 
@@ -105,11 +105,11 @@ export const QuestionnaireData = {
       type: "single",
       required: true,
       options: [
-        "Muito insatisfeito",
-        "Insatisfeito",
-        "Regular",
-        "Satisfeito",
         "Muito satisfeito",
+        "Satisfeito",
+        "Regular",
+        "Insatisfeito",
+        "Muito insatisfeito",
       ],
     },
 
@@ -120,26 +120,27 @@ export const QuestionnaireData = {
       type: "single",
       required: true,
       options: [
-        "Muito insatisfeito",
-        "Insatisfeito",
-        "Regular",
-        "Satisfeito",
         "Muito satisfeito",
+        "Satisfeito",
+        "Regular",
+        "Insatisfeito",
+        "Muito insatisfeito",
       ],
     },
 
     {
       id: "orientacoes-casa-escola",
       name: "orientacoes-para-casa-escola-sao-claras",
-      question: "As orientações para casa e escola são claras e aplicáveis?",
+      question:
+        "Sobre a clareza da orientações para utilizar em casa ou escola, qual o seu nível de satisfação?",
       type: "single",
       required: true,
       options: [
-        "Muito insatisfeito",
-        "Insatisfeito",
-        "Regular",
-        "Satisfeito",
         "Muito satisfeito",
+        "Satisfeito",
+        "Regular",
+        "Insatisfeito",
+        "Muito insatisfeito",
       ],
     },
 
@@ -150,11 +151,11 @@ export const QuestionnaireData = {
       type: "single",
       required: true,
       options: [
-        "Muito insatisfeito",
-        "Insatisfeito",
-        "Regular",
-        "Satisfeito",
         "Muito satisfeito",
+        "Satisfeito",
+        "Regular",
+        "Insatisfeito",
+        "Muito insatisfeito",
       ],
     },
 
